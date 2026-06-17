@@ -31,7 +31,8 @@ spec:
     spec:
       containers:
         - name: postgres
-          image: postgres:15-alpine
+          image: docker.io/library/postgres:15-alpine
+          imagePullPolicy: Never
           ports:
             - containerPort: 5432
           envFrom:
